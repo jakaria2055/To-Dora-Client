@@ -2,7 +2,8 @@ import axios from "axios";
 import { create } from "zustand";
 import { unauthorized } from "../utility/utility";
 
-const Base_URL="http://localhost:8080/api/v1";
+// const Base_URL="http://localhost:8080/api/v1";
+const Base_URL = "https://to-dora-server.vercel.app/api/v1";
 
 const TaskStore = create((set) => ({
   TaskForm: {
